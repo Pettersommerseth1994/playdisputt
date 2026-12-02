@@ -49,6 +49,11 @@
 .coin b { font-family: var(--font-display); font-weight: 900; font-size: 1.36rem; line-height: 1.1; }
 .coin .p { font-family: var(--font-display); font-weight: 900; font-size: clamp(2.6rem, 5.6vw, 4.2rem); line-height: 1; }
 .coin span { font-weight: 700; color: rgb(var(--ink-rgb) / 0.78); }
+.coin .was { display: flex; align-items: center; justify-content: center; gap: 0.45rem; }
+.coin .was s { font-size: 1.15rem; font-weight: 700; color: rgb(var(--ink-rgb) / 0.6); text-decoration-thickness: 2px; }
+.coin .was i { padding: 0.1rem 0.6rem 0.15rem; border-radius: var(--r-pill); font-style: normal; font-size: 0.8rem; font-weight: 800; line-height: 1.2; color: var(--yellow); background: var(--ink); transform: rotate(-3deg); white-space: nowrap; }
+@media (max-width: 40rem) { .coin .was { gap: 0.2rem; } .coin .was s { font-size: 0.62rem; } .coin .was i { font-size: 0.5rem; padding: 0.05rem 0.35rem 0.08rem; } }
+@media (max-width: 24rem) { .coin .was s { font-size: 0.54rem; } .coin .was i { font-size: 0.44rem; padding-inline: 0.28rem; } }
 .coin em { position: absolute; top: 12%; right: 10%; padding: 0.15rem 0.7rem; border-radius: var(--r-pill); font-style: normal; font-size: 0.78rem; font-weight: 800; color: var(--cream); background: var(--burgundy-600); rotate: 6deg; }
 @media (max-width: 52rem) { .zz { grid-template-columns: 1fr; } .zz.rev .zt { order: 0; } .zz .blob { width: min(76vw, 21rem); } .bubbles { grid-template-columns: 1fr; } .bubbles .quote:nth-child(2) { margin-top: 0; } }
 
@@ -273,9 +278,9 @@ a.lchip[aria-current] { box-shadow: 0 0 0 2px var(--yellow), var(--shadow-1); }
 <section id="pris" class="sec"><div class="wrap">
   <div class="sec-head center"><h2 class="h2">De tre første rundene er gratis</h2><p class="lead rv">Så betaler bare verten, og alle kan være med.</p></div>
   <div class="coins">
-    <div class="coin rv"><em>Mest populær</em><b>En kveld</b><div class="p">75 kr</div><span>Gjelder i 12 timer</span></div>
-    <div class="coin rv" style="--d:.1s"><b>En helg</b><div class="p">100 kr</div><span>Gjelder i 72 timer</span></div>
-    <div class="coin rv" style="--d:.2s"><b>For ett år</b><div class="p">150 kr</div><span>Gjelder i 12 måneder</span></div>
+    <div class="coin rv"><em>Mest populær</em><b>En kveld</b><div class="was"><i>−50 %</i><s>149 kr</s></div><div class="p">75 kr</div><span>Gjelder i 12 timer</span></div>
+    <div class="coin rv" style="--d:.1s"><b>En helg</b><div class="was"><i>−50 %</i><s>199 kr</s></div><div class="p">100 kr</div><span>Gjelder i 72 timer</span></div>
+    <div class="coin rv" style="--d:.2s"><b>For ett år</b><div class="was"><i>−50 %</i><s>299 kr</s></div><div class="p">150 kr</div><span>Gjelder i 12 måneder</span></div>
   </div>
 </div></section>
 </main>
